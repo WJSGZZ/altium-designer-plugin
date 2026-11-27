@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, and cite coffeenmusic/altium-mcp, on which it is based."
+type: software
+title: "altium-designer-plugin: an MCP server for Altium Designer"
+abstract: "A Model Context Protocol server that drives Altium Designer on Windows through its DelphiScript engine, packaged as a plugin for Claude Code, Codex and Claude Desktop. It extends coffeenmusic/altium-mcp with fixes and checks found on Altium Designer 26, safeguards for working beside a user in the same Altium session, automatic project backups and automatic Altium restarts."
+authors:
+  - alias: "WJSGZZ"
+version: "0.1.0"
+date-released: "2026-11-27"
+repository-code: "https://github.com/WJSGZZ/altium-designer-plugin"
+url: "https://github.com/WJSGZZ/altium-designer-plugin"
+license: "MIT"
+keywords:
+  - "altium"
+  - "altium-designer"
+  - "pcb"
+  - "schematic"
+  - "eda"
+  - "mcp"
+references:
+  - type: software
+    title: "altium-mcp"
+    authors:
+      - family-names: "Thompson"
+        given-names: "Stephen"
+        alias: "coffeenmusic"
+    repository-code: "https://github.com/coffeenmusic/altium-mcp"
+    license: "MIT"
+    notes: "Upstream of the MCP server in this package (base commit e8dcd0e)."
+  - type: software
+    title: "altium-scripts-skill"
+    authors:
+      - family-names: "Thompson"
+        given-names: "Stephen"
+        alias: "coffeenmusic"
+    repository-code: "https://github.com/coffeenmusic/altium-scripts-skill"
+    notes: "DelphiScript API reference used while developing. It declares no license and is not included in this package; the tool ensure_altium_script_skill installs it on request."

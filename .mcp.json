@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "altium": {
+      "command": "python",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/start_server.py"
+      ],
+      "env": {
+        "ALTIUM_MCP_SNAPSHOT_PS1": "${CLAUDE_PLUGIN_ROOT}/tools/snapshot.ps1"
+      }
+    }
+  }
+}

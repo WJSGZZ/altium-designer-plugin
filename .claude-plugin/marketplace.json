@@ -1,0 +1,14 @@
+{
+  "name": "altium-designer-local",
+  "owner": {
+    "name": "WJSGZZ"
+  },
+  "description": "Local marketplace holding only this plugin",
+  "plugins": [
+    {
+      "name": "altium-designer",
+      "source": "./",
+      "description": "MCP server that lets an AI agent drive Altium Designer on the same Windows PC: schematics, symbols and footprints, PCB layout, ERC and DRC, outputs."
+    }
+  ]
+}

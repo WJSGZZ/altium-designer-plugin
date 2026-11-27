@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "altium": {
+      "type": "stdio",
+      "command": "python",
+      "args": [
+        "${PLUGIN_ROOT}/start_server.py"
+      ],
+      "env": {
+        "ALTIUM_MCP_SNAPSHOT_PS1": "${PLUGIN_ROOT}/tools/snapshot.ps1"
+      }
+    }
+  }
+}

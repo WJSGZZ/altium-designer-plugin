@@ -1,0 +1,285 @@
+{
+  "name": "altium-designer",
+  "version": "0.1.0",
+  "source": {
+    "altium_mcp": "1d941c91b158897a443aa8392369571c1a8178cf"
+  },
+  "files": {
+    ".claude-plugin/marketplace.json": {
+      "sha256": "91bf7c8b6809e9ea60ad993459e8424699fd08bda644c8ec945d50024625bd2b",
+      "bytes": 399
+    },
+    ".claude-plugin/plugin.json": {
+      "sha256": "5c59e3a4eebdf1012a04e38da45efc6fa074cefa8ed40be60f126bd2dbf5021a",
+      "bytes": 560
+    },
+    ".codex-plugin/plugin.json": {
+      "sha256": "33098cb9b8b205cf3204d62bad1419b222a85439e71828be8f6ee471dd3bfc0b",
+      "bytes": 555
+    },
+    ".mcp.json": {
+      "sha256": "eb91635e1021dbf6ba1489e244478bc1e05bc3aa61d8eccd92b458fec856b519",
+      "bytes": 249
+    },
+    "CITATION.cff": {
+      "sha256": "217b0ad4374952c9fe413f2aa01c8b43cbedb0eaf3bfbe422e5380419ff45805",
+      "bytes": 1656
+    },
+    "LICENSE": {
+      "sha256": "049501fd54d27852507853a5b88094ca1c6ff97404418a5032f3310eecc9cde6",
+      "bytes": 1071
+    },
+    "NOTICE.md": {
+      "sha256": "cc1fcdce7dfd838c35c4d10cf6a3f5bbd1e82ca9a8ab440c2ae1a26ccae5704c",
+      "bytes": 2023
+    },
+    "README.md": {
+      "sha256": "9f3e2fded416ea3db3ac78a1e26978f6d8d8d82b6f0b9020ce78044d4e571f94",
+      "bytes": 7527
+    },
+    "README.zh-CN.md": {
+      "sha256": "f9323b4f6a1ad1a8ba79cf274db2717bcd8cac20f76bb4fea6df69bdb4ef31cb",
+      "bytes": 8238
+    },
+    "claude-desktop/altium-mcp.dxt": {
+      "sha256": "83f3ae779609e2e9cdeb2ee7cc505dae115bf720cf0f12de03d846f760551c38",
+      "bytes": 552659
+    },
+    "extras/vm-bridge/README.md": {
+      "sha256": "d7876196bebfa19c3be9dd7ba87f34756076d75309dcf47ff30a9b5c00436c68",
+      "bytes": 6282
+    },
+    "extras/vm-bridge/mac_side.py": {
+      "sha256": "e57abf0d9121847d4899795f44913468f5f9609a404d01599835e9672fc9f0da",
+      "bytes": 2341
+    },
+    "extras/vm-bridge/win_side.py": {
+      "sha256": "7c2d96d4e909eb348fda9ef23fa88801a78641cde016795e4a75425ecafe6a7d",
+      "bytes": 3393
+    },
+    "mcp.json": {
+      "sha256": "a2a66e9d9cc5580a67562e06e592dde67fdfe7c0242fee5d6115615439f8734d",
+      "bytes": 330
+    },
+    "plugin.json": {
+      "sha256": "48234883ec95c9aea715a247f400e76926b833e0d295057e73c23c235022f726",
+      "bytes": 599
+    },
+    "requirements.txt": {
+      "sha256": "b10f6c39c1f9c09a9eb0bc393ec0bdbfb7afe7059a278301f61f2cf42273c84e",
+      "bytes": 63042
+    },
+    "server/AltiumScript/Altium_API.PrjScr": {
+      "sha256": "a2060c11bebe291cbd4c5e6f6734053ca5ae415d31bacb7c3327597a481336f9",
+      "bytes": 38014
+    },
+    "server/AltiumScript/Altium_API.pas": {
+      "sha256": "a8870c7b232e146b8202c3001e0e33a630bc1e4c3d035ae1ac81574cd583baee",
+      "bytes": 82411
+    },
+    "server/AltiumScript/json_utils.pas": {
+      "sha256": "8c5f023d5781db13033f6248c6664e3e898b3bc7da3ee30ab6935e6f232a14d0",
+      "bytes": 7479
+    },
+    "server/AltiumScript/other_utils.pas": {
+      "sha256": "828c1eb320ebd3dbec38c3de0d2584c2e8ae673c374a7934a6681fe152ef8cdc",
+      "bytes": 89872
+    },
+    "server/AltiumScript/pcb_layout.pas": {
+      "sha256": "a68e241191d2440f7887a24e37bb8725aa862ca6a1cffc82e81920fd12ca5284",
+      "bytes": 40856
+    },
+    "server/AltiumScript/pcb_layout_duplicator.pas": {
+      "sha256": "35aad17fe327c3f179fb4d2a8e926a5b41703c9fc82f5f6351f5d4052a3df3cf",
+      "bytes": 33849
+    },
+    "server/AltiumScript/pcb_utils.pas": {
+      "sha256": "b5c64bf84fa7a435c1b31dec4a5d549f3d8925fb2612f0d606d0e463ff4636d2",
+      "bytes": 355745
+    },
+    "server/AltiumScript/schematic_utils.pas": {
+      "sha256": "4ca2d6a457b9d8d007c9cdd206f368d3def635dca473d5e202a0ed912cc201c4",
+      "bytes": 175372
+    },
+    "server/AltiumScript/silk_autoplacer.pas": {
+      "sha256": "af09e0a8a585532cf8d06e34f815b2daad13132e15649a26c41b34133d052c87",
+      "bytes": 50027
+    },
+    "server/SandboxScript/Sandbox.PrjScr": {
+      "sha256": "ebe817ea8619ab5e489a0eb5b7a4138e50f6b94d3f5f29e3e0e21a11c78857ed",
+      "bytes": 647
+    },
+    "server/SandboxScript/Sandbox.pas": {
+      "sha256": "7dbb9e8d1991743d1cb44ada93e1bdb8c251da926e8638ce1697bad9693f2283",
+      "bytes": 22244
+    },
+    "server/altium_files.py": {
+      "sha256": "1533900e05cd3b771883ed5246279a4ea02a83fa5aeb76b4b5ec0bd7d851f17a",
+      "bytes": 2717
+    },
+    "server/altium_install.py": {
+      "sha256": "a3850970d83d66dfdf3556e6aede0ab8fd77a5e5d560844d23e5959042376855",
+      "bytes": 3534
+    },
+    "server/altium_restart.py": {
+      "sha256": "a62f9d4e1bed9f876ab05e0ba56846bc1856f8602e77faea1aa47ef6ec725700",
+      "bytes": 14370
+    },
+    "server/collab.py": {
+      "sha256": "d5efe4b2b100830cee004459add72b6f65fbfac64e353f30a46fa7e00f23b0fd",
+      "bytes": 29463
+    },
+    "server/copper_net.py": {
+      "sha256": "b1278c7f5c0e042719cbef93bfc4d8e01af2a6925bcf8241386b4c2d5c69d50d",
+      "bytes": 10807
+    },
+    "server/dblib.py": {
+      "sha256": "f1525cf852e7a2223bfbc2dc969049ebbd0ea6638c945a48b5f0674aea54a66b",
+      "bytes": 16961
+    },
+    "server/drc.py": {
+      "sha256": "07f9969c66e2e979b16a5d861a180d1f5f652b84a6788115a7833846b3515f4a",
+      "bytes": 9861
+    },
+    "server/eco_preview.py": {
+      "sha256": "2fd57db59f21b7592c4daa44037e27a8bb81bf50e2863ed7bb682979e8d7f7f2",
+      "bytes": 24820
+    },
+    "server/exchange_lock.py": {
+      "sha256": "2d8ab0d6a72d8a001b84c546f20b0ebf2edafa4bf116386ebe8995c68f00eb4f",
+      "bytes": 1713
+    },
+    "server/footprint_tools.py": {
+      "sha256": "8d5548cc1f8b4a53ef39026bec11f59e9ca7b3b7fe9f2059569b7172c0978fc7",
+      "bytes": 18491
+    },
+    "server/hierarchy_check.py": {
+      "sha256": "b6e8778810fac64f8ebe0e55ea40f6a41d9206b95d1e5c6cbcf4853ffd8a38b5",
+      "bytes": 35626
+    },
+    "server/label_blocks.py": {
+      "sha256": "dc120b17448efa8623104816a93d1c42cec355e92796ca2cf0b7563ff2062d55",
+      "bytes": 32759
+    },
+    "server/lib_search.py": {
+      "sha256": "19799720aa591025797b6308ced573a4bb3c970ed7a67230179d3db7cd7544a6",
+      "bytes": 15557
+    },
+    "server/main.py": {
+      "sha256": "5b9df85d08897b51e4644caa6d8a1bf231393d1185cd308598442e3a98b3b007",
+      "bytes": 475715
+    },
+    "server/net_check.py": {
+      "sha256": "49f2391ebe94e8b35600b2eacf0be8564378df4684742ef23a29a40d4aab1015",
+      "bytes": 17466
+    },
+    "server/netlist_diff.py": {
+      "sha256": "93f8904f751d18b156aefcef380ba6e44e1fe875aedd975ec5290eecd671c1ba",
+      "bytes": 8009
+    },
+    "server/outjob_edit.py": {
+      "sha256": "73f3a6e5cb18f55aa850d3c768ef21aa932f38fb96a8e25944ef2313b926d705",
+      "bytes": 24330
+    },
+    "server/outjob_parser.py": {
+      "sha256": "ef66411a3220b610bad14ff6e166c79bc917fd6181dce3e411af1baba015885b",
+      "bytes": 8893
+    },
+    "server/pcb_edit.py": {
+      "sha256": "84ddd872451c13ede016186e6f9412ac6ec439d5cdcde1d91fe9b7c21e9ca499",
+      "bytes": 5176
+    },
+    "server/pcb_geometry.py": {
+      "sha256": "a276218a09e6820b061b4aaa4fe6fecc1a2365f91a51ea49adba585caa44f202",
+      "bytes": 18060
+    },
+    "server/pcb_layers.py": {
+      "sha256": "439c20954aea8ea7c3250c08409cee9d9fd50d5cb019275c23b33b043f33aa9d",
+      "bytes": 5785
+    },
+    "server/pcb_layout.py": {
+      "sha256": "6cf83c14e883182416253fbc96f1955aa8bd2f42d3dc0d4e3c8d014a9782a408",
+      "bytes": 17257
+    },
+    "server/pcb_query.py": {
+      "sha256": "8023c6735335e7c1501f730bb5e81807141c9eaf83c2536e956ce86d9ff7995c",
+      "bytes": 12207
+    },
+    "server/pcb_rules.py": {
+      "sha256": "f09cc8f3a3a39029daab6fa582ee4c1150b1d1b78e0e0e717052aee2666d789a",
+      "bytes": 4189
+    },
+    "server/pcb_shapes.py": {
+      "sha256": "ebd84725a61d903a7a7b28da19a033bce10c90e6a6ef6684b976216aafeab5a3",
+      "bytes": 4662
+    },
+    "server/pcblib_file.py": {
+      "sha256": "709754b57d6ad7ecd185f09b4c1df7c96b691e9125408f12cd1908c20d7718cd",
+      "bytes": 6178
+    },
+    "server/pcblib_pads.py": {
+      "sha256": "189719398a8d733caa8b549b145cc149089769e33a353181a9240c768d74bca4",
+      "bytes": 9901
+    },
+    "server/project_components.py": {
+      "sha256": "05ef63d1fe89fc613085077b29a6fb8ff83e945e14a2165d83293179c6c9887a",
+      "bytes": 2302
+    },
+    "server/render.py": {
+      "sha256": "423ad83e8bccd8c94fe94faa823b75ee9872fd1901e26136513fd876c123e93d",
+      "bytes": 26007
+    },
+    "server/router.py": {
+      "sha256": "57ee3c7b2c241d564a10937a2416f21ef0217b7a46721f1bbe9aa3534d393c57",
+      "bytes": 13517
+    },
+    "server/routing.py": {
+      "sha256": "baaf52a39bb36e168a5aec71c730ae7c814ff68a2e86eef1309a540f6bee1485",
+      "bytes": 14649
+    },
+    "server/sandbox.py": {
+      "sha256": "5ea00c55ae5fb65d92e951bce7694ffdec3255781cf724fef5af1bdd92951d94",
+      "bytes": 67763
+    },
+    "server/sch_edit.py": {
+      "sha256": "7b1f333e3cfd745cf2bd2922c27a3c7747267bbd75c4023e9381486fceaea144",
+      "bytes": 21865
+    },
+    "server/schdoc_reader.py": {
+      "sha256": "3e487d9c732c67d79ac53d3e894ffc58ffa0972e7298c3a8659abddecef73e64",
+      "bytes": 5607
+    },
+    "server/schematic_check.py": {
+      "sha256": "b547b7ac10826aac8b999cab93d424960b3ab25122c028d794a13e898888ae01",
+      "bytes": 47491
+    },
+    "server/screenshot_target.py": {
+      "sha256": "a11bd607fdd0bdcd6f0ca79d6b410aa0e4253425af383f6e6766edb6117b1b50",
+      "bytes": 12148
+    },
+    "server/script_bundle.py": {
+      "sha256": "41301f608d6bed7c54d523137a51b21ddf509a67f0a191ed4463f793b4793fe8",
+      "bytes": 5714
+    },
+    "server/silkscreen.py": {
+      "sha256": "cedcdce5248a3b56962fffce85ea0bcd7479ee1c07fbc395ac84bf08f1f0e4ed",
+      "bytes": 53250
+    },
+    "server/symbol_placement_rules.txt": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "server/win_processes.py": {
+      "sha256": "cfc02db94b66d14a5495fe34bf8f4c451890043120a32d5b711eafb4be029a30",
+      "bytes": 3524
+    },
+    "start_server.py": {
+      "sha256": "cbe9030a63b48e8e486e256809fdd15369f141107bfa02b0c2a747df3c1b0e97",
+      "bytes": 15898
+    },
+    "tools/snapshot.ps1": {
+      "sha256": "890ad40d55b896b136b21bc6e2894992a5311873a6e6d5b336167893b04508da",
+      "bytes": 2963
+    }
+  }
+}

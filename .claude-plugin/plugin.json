@@ -1,0 +1,20 @@
+{
+  "name": "altium-designer",
+  "version": "0.1.0",
+  "description": "MCP server that lets an AI agent drive Altium Designer on the same Windows PC: schematics, symbols and footprints, PCB layout, ERC and DRC, outputs.",
+  "author": {
+    "name": "WJSGZZ"
+  },
+  "homepage": "https://github.com/WJSGZZ/altium-designer-plugin",
+  "repository": "https://github.com/WJSGZZ/altium-designer-plugin",
+  "license": "MIT",
+  "keywords": [
+    "altium",
+    "altium-designer",
+    "pcb",
+    "schematic",
+    "eda",
+    "mcp"
+  ],
+  "displayName": "Altium Designer"
+}
